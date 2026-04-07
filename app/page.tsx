@@ -1,19 +1,29 @@
 import "./home.css";
+import "./navbar.css";
 
 export default function Home() {
   return (
-    <div className="cont">
-      <h1>Minhas Férias</h1>
+    <>
+      <div className="navbar">
+        <a href="/">Home</a>
+        <a href="/meusPlanos">Meus Planos</a>
+        <a href="/sobre">Sobre</a>
+      </div>
 
-      <p>
-        Nas minhas férias, eu aproveitei bastante para descansar e sair com meus amigos.
-        Também passei um tempo jogando, assistindo séries e curtindo momentos com a família. 
+      <div className="cont">
+        <h1>Inicio</h1>
+
+        <p>
+        Este site foi criado com o objetivo de me apresentar, mostrando um pouco
+        sobre quem eu sou, minha rotina atual e meus planos para o futuro.
       </p>
 
       <p>
-        Foi um período muito bom para relaxar e esquecer um pouco da rotina da escola.
-        Necessário pra minha volta a rotina normal.
+        Aqui você poderá conhecer mais sobre minha trajetória no SENAI, meus
+        objetivos profissionais e o caminho que pretendo seguir na área de
+        tecnologia.
       </p>
-    </div>
+      </div>
+    </>
   );
 }
